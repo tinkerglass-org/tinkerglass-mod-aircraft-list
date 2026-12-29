@@ -29,7 +29,7 @@
   "build": {
     "preload": {
       "src": [
-        "aircraft_list.c"
+        "src/mod.c"
       ]
     }
   },
