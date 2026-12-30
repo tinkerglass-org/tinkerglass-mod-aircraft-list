@@ -17,7 +17,7 @@
  *
  * Layout of UavSwitchDataSource on the Goggles 3 01.00.1600 (Ghidra, DuStatusMenu.c's bounds checks):
  * the selected table index at +0x230, the table int[13] at +0x238, its length at +0x26c; the same
- * offsets in the Goggles N3's 01.00.0900 (OnGet, At and Size read them). The N3 loads the UI library
+ * offsets in the Goggles N3's 01.00.1500 (OnGet, At and Size read them). The N3 loads the UI library
  * RTLD_LOCAL, out of dlsym's reach: every lookup goes through tg_sym.
  * Settings are live: they apply the next time the list opens.
  *
