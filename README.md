@@ -37,7 +37,7 @@ How it works: the list is drawn from a table of product types that DJI's UI fill
 (`DuStatusMenu::UavSwitchDataSource`, `libew_gls.so`), and its radio group skips a row whose item
 is NULL. The mod leaves the table, the row count and the radio mark alone and wraps one exported
 function, the row's item (`DuStatusMenuUavSwitchItemMenuDataSource_At`): for a hidden row it
-returns NULL ([view.h](view.h)). It only removes rows, so rows other mods add to the list (the
+returns NULL ([view.h](src/view.h)). It only removes rows, so rows other mods add to the list (the
 `analog` mod's ANALOG) stay. The data source's field offsets come from 01.00.1600 and are the same
 in the Goggles N3's 01.00.1500. The N3 loads the UI library so that `dlsym` can't see it: the mod
 finds its functions with the SDK's `tg_sym`.

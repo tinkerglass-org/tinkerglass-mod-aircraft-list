@@ -9,7 +9,7 @@
 #include <stdlib.h>
 #include <string.h>
 
-#include "../view.h"
+#include "../src/view.h"
 
 static int parse_lut(char *s, int *lut) {
     int n = 0;
